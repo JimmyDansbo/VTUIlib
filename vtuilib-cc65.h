@@ -33,7 +33,7 @@
 #define LIGHTRED	10
 #define DARKGRAY	11
 #define MIDGRAY		12
-#define LIGHTGREEEN	13
+#define LIGHTGREEN	13
 #define LIGHTBLUE	14
 #define LIGHTGRAY	15
 
